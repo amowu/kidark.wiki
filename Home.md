@@ -31,3 +31,11 @@ amowu.com 這個專案是 KidArk 的前身。
 - 戒指：可變身為動物進入方舟
   - 需完成註冊任務才能獲得
   - 變身的動物是依照登入 IP 來判斷該地區代表性動物
+
+## 開發工具
+
+Sublime Text 3 Packages
+
+Chrome Extension
+
+- [Redux DevTools Extension](https://github.com/zalmoxisus/redux-devtools-extension)
