@@ -1,8 +1,8 @@
+> UPDATE: 2015-12-3 [efe7507](https://github.com/airbnb/javascript/blob/efe7507e65a6ef95f04ffa33297ae397e8b63399/react/README.md)
+
 # Airbnb React/JSX Style Guide
 
 *A mostly reasonable approach to React and JSX*
-
-> UPDATE: 2015-12-3 [efe7507](https://github.com/airbnb/javascript/blob/efe7507e65a6ef95f04ffa33297ae397e8b63399/react/README.md)
 
 ## Table of Contents
 
