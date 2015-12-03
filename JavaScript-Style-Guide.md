@@ -1,4 +1,4 @@
-> Version: [5c14e2d](https://github.com/feross/standard/blob/5c14e2d93d8adf4ebdc51e79589427badd2c4195/RULES.md)
+> Version: [5c14e2d](https://github.com/feross/standard/blob/5c14e2d93d8adf4ebdc51e79589427badd2c4195/RULES.md) 2015/12/3
 
 # JavaScript Standard Style
 
