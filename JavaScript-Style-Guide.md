@@ -1,3 +1,5 @@
+> UPDATE: 2015-12-3 [5c14e2d](https://github.com/feross/standard/blob/5c14e2d93d8adf4ebdc51e79589427badd2c4195/RULES.md)
+
 # JavaScript Standard Style
 
 [![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)
@@ -7,8 +9,6 @@ rules.
 
 The best way to learn about `standard` is to just install it and give it a try on
 your code.
-
-> UPDATE: 2015-12-3 [5c14e2d](https://github.com/feross/standard/blob/5c14e2d93d8adf4ebdc51e79589427badd2c4195/RULES.md)
 
 ## Rules
 
